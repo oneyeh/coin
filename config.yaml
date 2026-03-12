@@ -1,0 +1,24 @@
+# Coin Wallet Search 設定檔
+
+system:
+  # 背景驗證每批次的數量上限 (預設: 20，受限於 Blockchair API)
+  verifier_batch_size: 20
+  
+  # 背景驗證強制觸發的分鐘數 (預設: 30 分鐘)
+  verifier_flush_minutes: 30
+  
+  # API 請求間隔限制，單位: 秒 (預設: 1 秒以免觸發 Blockchair HTTP 429)
+  api_rate_limit: 1
+
+  # 單一報告區塊累積幾個地址即往上匯報 (預設: 1000)
+  worker_report_batch: 1000
+
+  # 主控台每隔幾秒印出一次狀態報告 (預設: 30)
+  status_report_interval: 30
+
+paths:
+  # 存放各鏈命中紀錄的資料夾名稱
+  hits_dir: "hits"
+  
+  # 存放布隆過濾器快取的資料夾名稱
+  data_dir: "data"
